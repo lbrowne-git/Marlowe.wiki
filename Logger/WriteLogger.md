@@ -1,16 +1,20 @@
+[`< Back`](./)
+
+---
+
 # WriteLogger
 
 Namespace: Marlowe.Logger
 
 Allows For the writing of logging information to a specified file or defaults to a file in the build location.
- Implements [ILogger](./marlowe.logger.ilogger.md).
+ Implements [ILogger](./marlowe.logger.ilogger).
 
 ```csharp
 public class WriteLogger : ILogger
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WriteLogger](./marlowe.logger.writelogger.md)<br>
-Implements [ILogger](./marlowe.logger.ilogger.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WriteLogger](./marlowe.logger.writelogger)<br>
+Implements [ILogger](./marlowe.logger.ilogger)
 
 ## Constructors
 
@@ -22,7 +26,7 @@ public WriteLogger(Levels lvl)
 
 #### Parameters
 
-`lvl` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`lvl` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **WriteLogger(Levels, String)**
 
@@ -32,7 +36,7 @@ public WriteLogger(Levels level, string dir)
 
 #### Parameters
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 `dir` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -58,7 +62,7 @@ public void WriteHeader(string heading, Levels level)
 
 `heading` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **WriteContent(String)**
 
@@ -80,7 +84,7 @@ public void WriteContent(string content, Levels level)
 
 `content` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **LogSymbolTable(SymbolTable)**
 
@@ -90,7 +94,7 @@ public void LogSymbolTable(SymbolTable symbolTable)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **WriteSymbolNode(IDictionary&lt;String, SymbolNode&gt;, String)**
 
@@ -112,7 +116,7 @@ public void WriteClassTable(SymbolTable symbolTable)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **WriteFunctionNode(IDictionary&lt;String, SymbolFunctionNode&gt;, String)**
 
@@ -125,3 +129,7 @@ public void WriteFunctionNode(IDictionary<string, SymbolFunctionNode> dictonary,
 `dictonary` [IDictionary&lt;String, SymbolFunctionNode&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2)<br>
 
 `header` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+---
+
+[`< Back`](./)

@@ -1,23 +1,23 @@
-# SymbolFunctionNode
+[`< Back`](./)
+
+---
+
+# SymbolVariableNode
 
 Namespace: Marlowe.Utilities
 
-Allows for the storing of a function paramaters as well as extending the [SymbolVariableNode](./marlowe.utilities.symbolvariablenode.md).
+An element containg properties about variables and methods calls. Allows for extension by different languages to meet their syntax.
 
 ```csharp
-public class SymbolFunctionNode : SymbolNode, ISymbolNode
+public class SymbolVariableNode : SymbolNode, ISymbolNode
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SymbolNode](./marlowe.utilities.symbolnode.md) → [SymbolFunctionNode](./marlowe.utilities.symbolfunctionnode.md)<br>
-Implements [ISymbolNode](./marlowe.utilities.isymbolnode.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SymbolNode](./marlowe.utilities.symbolnode) → [SymbolVariableNode](./marlowe.utilities.symbolvariablenode)<br>
+Implements [ISymbolNode](./marlowe.utilities.isymbolnode)
 
-## Fields
+**Remarks:**
 
-### **Paramaters**
-
-```csharp
-public IDictionary<string, SymbolNode> Paramaters;
-```
+Extends [ISymbolNode](./marlowe.utilities.isymbolnode)
 
 ## Properties
 
@@ -85,20 +85,12 @@ ParserRuleContext<br>
 
 ## Constructors
 
-### **SymbolFunctionNode()**
+### **SymbolVariableNode()**
 
 ```csharp
-public SymbolFunctionNode()
+public SymbolVariableNode()
 ```
 
-## Methods
+---
 
-### **ToString()**
-
-```csharp
-public string ToString()
-```
-
-#### Returns
-
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[`< Back`](./)

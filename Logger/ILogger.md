@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ILogger
 
 Namespace: Marlowe.Logger
@@ -30,7 +34,7 @@ void WriteHeader(string heading, Levels level)
 
 `heading` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **WriteContent(String)**
 
@@ -52,7 +56,7 @@ void WriteContent(string content, Levels level)
 
 `content` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **LogSymbolTable(SymbolTable)**
 
@@ -62,7 +66,7 @@ void LogSymbolTable(SymbolTable symbolTable)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **WriteSymbolNode(IDictionary&lt;String, SymbolNode&gt;, String)**
 
@@ -84,7 +88,7 @@ void WriteClassTable(SymbolTable symbolTable)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **WriteFunctionNode(IDictionary&lt;String, SymbolFunctionNode&gt;, String)**
 
@@ -97,3 +101,7 @@ void WriteFunctionNode(IDictionary<string, SymbolFunctionNode> dictonary, string
 `dictonary` [IDictionary&lt;String, SymbolFunctionNode&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2)<br>
 
 `header` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+---
+
+[`< Back`](./)

@@ -1,14 +1,18 @@
+[`< Back`](./)
+
+---
+
 # EntryPointCriteria
 
 Namespace: Marlowe.Utilities
 
-A switch used to determine if there is a valid entrypoint into a [SymbolTable](./marlowe.utilities.symboltable.md) collection.
+A switch used to determine if there is a valid entrypoint into a [SymbolTable](./marlowe.utilities.symboltable) collection.
 
 ```csharp
 public class EntryPointCriteria
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntryPointCriteria](./marlowe.utilities.entrypointcriteria.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntryPointCriteria](./marlowe.utilities.entrypointcriteria)
 
 ## Constructors
 
@@ -49,3 +53,7 @@ public bool EntryPointFound()
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+---
+
+[`< Back`](./)

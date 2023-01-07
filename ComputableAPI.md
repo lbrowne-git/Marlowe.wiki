@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ComputableAPI
 
 Namespace: Marlowe
@@ -8,7 +12,7 @@ Acts as a form of Data Layer for objects used throughout the application.
 public class ComputableAPI
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ComputableAPI](./marlowe.computableapi.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ComputableAPI](./marlowe.computableapi)
 
 ## Fields
 
@@ -49,3 +53,7 @@ public static bool ShowSymbolTable;
 ```csharp
 public ComputableAPI()
 ```
+
+---
+
+[`< Back`](./)

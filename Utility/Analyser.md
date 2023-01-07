@@ -1,15 +1,18 @@
-# CSharpAnalyser
+[`< Back`](./)
 
-Namespace: Marlowe.CSharp
+---
 
-The CSharp implementation of the [Analyser](./marlowe.utilities.analyser.md), which acts as a
- contoller for the [CSharpLexer](./csharplexer.md) and [CSharpParser](./csharpparser.md) passing it an input stream.
+# Analyser
+
+Namespace: Marlowe.Utilities
+
+An intermediary layer for all  Lexers and Parsers. It provides connections to abstract implementation of ANTLR4's run time libraries, which can be used to extend this analyser for any language built this way.
 
 ```csharp
-public class CSharpAnalyser : Marlowe.Utilities.Analyser
+public abstract class Analyser
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Analyser](./marlowe.utilities.analyser.md) → [CSharpAnalyser](./marlowe.csharp.csharpanalyser.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Analyser](./marlowe.utilities.analyser)
 
 ## Properties
 
@@ -69,14 +72,6 @@ public CommonTokenStream CommonTokenStream { get; set; }
 
 CommonTokenStream<br>
 
-## Constructors
+---
 
-### **CSharpAnalyser(String)**
-
-```csharp
-public CSharpAnalyser(string text)
-```
-
-#### Parameters
-
-`text` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[`< Back`](./)

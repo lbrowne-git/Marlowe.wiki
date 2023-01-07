@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # SemanticAnalyser
 
 Namespace: Marlowe.Utilities
@@ -6,7 +10,7 @@ Namespace: Marlowe.Utilities
 public class SemanticAnalyser
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SemanticAnalyser](./marlowe.utilities.semanticanalyser.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SemanticAnalyser](./marlowe.utilities.semanticanalyser)
 
 ## Properties
 
@@ -18,7 +22,7 @@ public static ILogger Logger { get; set; }
 
 #### Property Value
 
-[ILogger](./marlowe.logger.ilogger.md)<br>
+[ILogger](./marlowe.logger.ilogger)<br>
 
 ## Constructors
 
@@ -40,18 +44,18 @@ public static SymbolNode OperationExpression(SymbolNode LNode, SymbolNode RNode,
 
 #### Parameters
 
-`LNode` [SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+`LNode` [SymbolNode](./marlowe.utilities.symbolnode)<br>
 The Left-hand expression, which the operation is happening to.
 
-`RNode` [SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+`RNode` [SymbolNode](./marlowe.utilities.symbolnode)<br>
  The Right-hand expression, which is performing an action against the left-hand node.
 
-`OP` [Operators](./marlowe.utilities.semanticanalyser.operators.md)<br>
+`OP` [Operators](./marlowe.utilities.semanticanalyser.operators)<br>
  A Operation provided by the SemanticAnalyser to be used by this function.
 
 #### Returns
 
-[SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+[SymbolNode](./marlowe.utilities.symbolnode)<br>
 A new  comprising of the input Left and Right
 
 ### **IsNumericType(Object)**
@@ -83,7 +87,7 @@ public static bool IsCorrectVariableType(SymbolNode sn)
 
 #### Parameters
 
-`sn` [SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+`sn` [SymbolNode](./marlowe.utilities.symbolnode)<br>
 A SymbolNode with a variable and type.
 
 #### Returns
@@ -99,15 +103,15 @@ public static SymbolNode LogicalOperationExpression(SymbolNode lNode, SymbolNode
 
 #### Parameters
 
-`lNode` [SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+`lNode` [SymbolNode](./marlowe.utilities.symbolnode)<br>
 
-`rNode` [SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+`rNode` [SymbolNode](./marlowe.utilities.symbolnode)<br>
 
-`logic` [Logical](./marlowe.utilities.semanticanalyser.logical.md)<br>
+`logic` [Logical](./marlowe.utilities.semanticanalyser.logical)<br>
 
 #### Returns
 
-[SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+[SymbolNode](./marlowe.utilities.symbolnode)<br>
 
 ### **IsStringLiteral(String)**
 
@@ -175,3 +179,7 @@ public static object ReturnObjectOfType(object obj, Type type)
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

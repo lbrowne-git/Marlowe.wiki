@@ -1,16 +1,20 @@
+[`< Back`](./)
+
+---
+
 # ConsoleLogger
 
 Namespace: Marlowe.Logger
 
 Allows For the writing of logging information to the console.
- Implements [ILogger](./marlowe.logger.ilogger.md).
+ Implements [ILogger](./marlowe.logger.ilogger).
 
 ```csharp
 public class ConsoleLogger : ILogger
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ConsoleLogger](./marlowe.logger.consolelogger.md)<br>
-Implements [ILogger](./marlowe.logger.ilogger.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ConsoleLogger](./marlowe.logger.consolelogger)<br>
+Implements [ILogger](./marlowe.logger.ilogger)
 
 ## Constructors
 
@@ -22,7 +26,7 @@ public ConsoleLogger(Levels levels)
 
 #### Parameters
 
-`levels` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`levels` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ## Methods
 
@@ -46,7 +50,7 @@ public void WriteHeader(string heading, Levels level)
 
 `heading` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **WriteContent(String)**
 
@@ -68,7 +72,7 @@ public void WriteContent(string content, Levels level)
 
 `content` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`level` [Levels](./marlowe.logger.ilogger.levels.md)<br>
+`level` [Levels](./marlowe.logger.ilogger.levels)<br>
 
 ### **LogSymbolTable(SymbolTable)**
 
@@ -78,7 +82,7 @@ public void LogSymbolTable(SymbolTable symbolTable)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **LogSymbolTable(SymbolTable, String)**
 
@@ -88,13 +92,13 @@ public void LogSymbolTable(SymbolTable symbolTable, string heading)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 `heading` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **WriteClassTable(SymbolTable)**
 
-Analyses a [SymbolTable](./marlowe.utilities.symboltable.md) and ouputs class information about a class.
+Analyses a [SymbolTable](./marlowe.utilities.symboltable) and ouputs class information about a class.
 
 ```csharp
 public void WriteClassTable(SymbolTable symbolTable)
@@ -102,7 +106,7 @@ public void WriteClassTable(SymbolTable symbolTable)
 
 #### Parameters
 
-`symbolTable` [SymbolTable](./marlowe.utilities.symboltable.md)<br>
+`symbolTable` [SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **WriteSymbolNode(IDictionary&lt;String, SymbolNode&gt;, String)**
 
@@ -127,3 +131,7 @@ public void WriteFunctionNode(IDictionary<string, SymbolFunctionNode> dictonary,
 `dictonary` [IDictionary&lt;String, SymbolFunctionNode&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2)<br>
 
 `header` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+---
+
+[`< Back`](./)

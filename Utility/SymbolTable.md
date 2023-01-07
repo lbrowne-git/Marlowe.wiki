@@ -1,14 +1,18 @@
+[`< Back`](./)
+
+---
+
 # SymbolTable
 
 Namespace: Marlowe.Utilities
 
-Returns an  class containing collections of [ISymbolNode](./marlowe.utilities.isymbolnode.md)s with different class properties.
+Returns an  class containing collections of [ISymbolNode](./marlowe.utilities.isymbolnode)s with different class properties.
 
 ```csharp
 public abstract class SymbolTable
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SymbolTable](./marlowe.utilities.symboltable.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SymbolTable](./marlowe.utilities.symboltable)
 
 ## Fields
 
@@ -44,7 +48,7 @@ public SymbolNode SearchSymbolTable(string key)
 
 #### Returns
 
-[SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+[SymbolNode](./marlowe.utilities.symbolnode)<br>
 
 ### **SearchSymbolTable(String, String)**
 
@@ -60,7 +64,7 @@ public SymbolNode SearchSymbolTable(string key, string className)
 
 #### Returns
 
-[SymbolNode](./marlowe.utilities.symbolnode.md)<br>
+[SymbolNode](./marlowe.utilities.symbolnode)<br>
 
 ### **GatherNamespaces()**
 
@@ -91,3 +95,7 @@ public List<SymbolTable> SortSymbolTableToClassTables()
 #### Returns
 
 [List&lt;SymbolTable&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
+
+---
+
+[`< Back`](./)

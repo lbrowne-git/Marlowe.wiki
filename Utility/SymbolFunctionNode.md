@@ -1,19 +1,27 @@
-# SymbolNode
+[`< Back`](./)
+
+---
+
+# SymbolFunctionNode
 
 Namespace: Marlowe.Utilities
 
-An  node element containg properties about variables and methods calls. Allows for extension by different languages to meet their syntax.
+Allows for the storing of a function paramaters as well as extending the [SymbolVariableNode](./marlowe.utilities.symbolvariablenode).
 
 ```csharp
-public abstract class SymbolNode : ISymbolNode
+public class SymbolFunctionNode : SymbolNode, ISymbolNode
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SymbolNode](./marlowe.utilities.symbolnode.md)<br>
-Implements [ISymbolNode](./marlowe.utilities.isymbolnode.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SymbolNode](./marlowe.utilities.symbolnode) → [SymbolFunctionNode](./marlowe.utilities.symbolfunctionnode)<br>
+Implements [ISymbolNode](./marlowe.utilities.isymbolnode)
 
-**Remarks:**
+## Fields
 
-Extends [ISymbolNode](./marlowe.utilities.isymbolnode.md)
+### **Paramaters**
+
+```csharp
+public IDictionary<string, SymbolNode> Paramaters;
+```
 
 ## Properties
 
@@ -79,19 +87,15 @@ public ParserRuleContext RuleContext { get; set; }
 
 ParserRuleContext<br>
 
-## Methods
+## Constructors
 
-### **HandleArthimatic(ParserRuleContext[], String)**
+### **SymbolFunctionNode()**
 
 ```csharp
-public void HandleArthimatic(ParserRuleContext[] multiplicative_expressionContexts, string arthmatic)
+public SymbolFunctionNode()
 ```
 
-#### Parameters
-
-`multiplicative_expressionContexts` ParserRuleContext[]<br>
-
-`arthmatic` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+## Methods
 
 ### **ToString()**
 
@@ -102,3 +106,7 @@ public string ToString()
 #### Returns
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+---
+
+[`< Back`](./)

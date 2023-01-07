@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # Interpeter
 
 Namespace: Marlowe
@@ -9,8 +13,8 @@ The executation engine of . Interprets the content
 public class Interpeter : ComputableAPI, IInterpetable
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ComputableAPI](./marlowe.computableapi.md) → [Interpeter](./marlowe.interpeter.md)<br>
-Implements [IInterpetable](./marlowe.iinterpetable.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ComputableAPI](./marlowe.computableapi) → [Interpeter](./marlowe.interpeter)<br>
+Implements [IInterpetable](./marlowe.iinterpetable)
 
 ## Fields
 
@@ -48,7 +52,7 @@ public Interpeter(List<SymbolTable> symbolTables, ILogger logger)
 
 `symbolTables` [List&lt;SymbolTable&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
 
-`logger` [ILogger](./marlowe.logger.ilogger.md)<br>
+`logger` [ILogger](./marlowe.logger.ilogger)<br>
 
 ### **Interpeter(List&lt;String&gt;, ILogger)**
 
@@ -60,7 +64,7 @@ public Interpeter(List<string> Files, ILogger logger)
 
 `Files` [List&lt;String&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
 
-`logger` [ILogger](./marlowe.logger.ilogger.md)<br>
+`logger` [ILogger](./marlowe.logger.ilogger)<br>
 
 ### **Interpeter(String)**
 
@@ -84,7 +88,7 @@ public SymbolTable ReturnExecutedSourceCodeAttribs()
 
 #### Returns
 
-[SymbolTable](./marlowe.utilities.symboltable.md)<br>
+[SymbolTable](./marlowe.utilities.symboltable)<br>
 
 ### **ExecuteSymbolFunction(SymbolFunctionNode)**
 
@@ -96,7 +100,7 @@ public object ExecuteSymbolFunction(SymbolFunctionNode funcNode)
 
 #### Parameters
 
-`funcNode` [SymbolFunctionNode](./marlowe.utilities.symbolfunctionnode.md)<br>
+`funcNode` [SymbolFunctionNode](./marlowe.utilities.symbolfunctionnode)<br>
 AA node containing a
 
 #### Returns
@@ -138,7 +142,7 @@ public void LogExecutedSymbolTable(ILogger logger)
 
 #### Parameters
 
-`logger` [ILogger](./marlowe.logger.ilogger.md)<br>
+`logger` [ILogger](./marlowe.logger.ilogger)<br>
 
 ### **LogExecutedSymbolTable()**
 
@@ -150,8 +154,8 @@ public void LogExecutedSymbolTable()
 
 ### **ExecuteAnalyser(List&lt;String&gt;)**
 
-Generates a list of class objects that can be gotten using [Interpeter.GetClassObjects(List&lt;String&gt;)](./marlowe.interpeter.md#getclassobjectsliststring) or [Interpeter.GetClassObjects(List&lt;String&gt;)](./marlowe.interpeter.md#getclassobjectsliststring).
- This is done by making use of the concrete implementation of [Analyser](./marlowe.utilities.analyser.md), and its analyser type can be changed.
+Generates a list of class objects that can be gotten using [Interpeter.GetClassObjects(List&lt;String&gt;)](./marlowe.interpeter#getclassobjectsliststring) or [Interpeter.GetClassObjects(List&lt;String&gt;)](./marlowe.interpeter#getclassobjectsliststring).
+ This is done by making use of the concrete implementation of [Analyser](./marlowe.utilities.analyser), and its analyser type can be changed.
 
 ```csharp
 public void ExecuteAnalyser(List<string> files)
@@ -206,3 +210,7 @@ public List<object> GenerateClassContext()
 
 [List&lt;Object&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
 a collection of dynamically created classes
+
+---
+
+[`< Back`](./)
